@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Spelling Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- DASHBOARD VIEW -->
+    <div id="dashboardView" class="view-section active">
+        <h1>🎒 Spelling Trainer</h1>
+        <div id="upcomingListContainer">
+            <!-- The next upcoming spelling list injects here dynamically -->
+        </div>
+    </div>
+
+    <!-- PRACTICE VIEW -->
+    <div id="practiceView" class="view-section">
+        <h1 id="practiceTitle">Practice Mode</h1>
+        <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+        <div id="progressText" class="progress-text">Word 0 of 0</div>
+
+        <button class="btn btn-primary action-btn" onclick="playAudio()">🔊 Hear Word (Repeat)</button>
+        <button class="btn btn-secondary action-btn" id="revealBtn" onclick="revealWord()">👁️ Reveal Word</button>
+        
+        <div id="wordDisplay" class="word-display">❓</div>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 15px;">
+            <button id="prevBtn" class="btn btn-secondary action-btn" style="margin-top: 0; margin-bottom: 0; flex: 1;" onclick="prevWord()">⬅️ Previous</button>
+            <button id="nextBtn" class="btn btn-primary action-btn" style="margin-bottom: 0; flex: 1;" onclick="nextWord()">➡️ Next Word</button>
+        </div>
+        <button class="btn btn-secondary" onclick="quitPractice()">⏹️ Quit Practice</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
